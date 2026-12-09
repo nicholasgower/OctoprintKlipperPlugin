@@ -55,13 +55,16 @@ fixes what it safely can — it never rewrites your `printer.cfg`.
 
 ## 🔗 Moonraker Connector
 
-**OctoKlipper and the Moonraker Connector cannot be used together**, and
-OctoKlipper is not yet designed for it: OctoKlipper takes over the connection
-dialog the connector needs, and its macros, config editor, Save Variables and
-log analysis are built around the serial connection.
+**OctoKlipper now works with the [Moonraker Connector](https://github.com/OctoPrint/OctoPrint-MoonrakerConnector).**
+OctoPrint 2.0 connectors do not run the serial connection OctoKlipper used to
+talk to, so its response handling now also listens to the connector's gcode log:
+macro responses, probe and `SAVE_CONFIG` messages and PID tuning keep working
+over Moonraker.
 
-- The Setup Wizard's Moonraker step and a startup notice in the web UI (shown on every page load, on any page) name the installed version, state the incompatibility and link to the connector's documentation.
-- If you connect through a connector whose printer responses never reach OctoKlipper, the plugin now says so and names the features that will not work; the wizard skips "Connect & verify" for such connectors instead of failing there.
+- Install the connector (`pip install OctoPrint-MoonrakerConnector`) and pick **Moonraker** as the connection type — OctoKlipper's connection panel shows its host, port and API key fields.
+- The Setup Wizard's Moonraker step and a startup notice in the web UI (shown on every page load, on any page) name the installed version and link to the connector's documentation.
+- The connector is still experimental and requires OctoPrint 2.0: the notice says so, and connector problems belong in the [connector's issue tracker](https://github.com/OctoPrint/OctoPrint-MoonrakerConnector/issues).
+- If you connect through a connector OctoKlipper has not been verified with, the plugin now says so and names the features that may not work; the wizard skips "Connect & verify" for such connectors instead of failing there.
 
 ## 🌍 Translations
 
