@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OctoKlipper 0.4.1\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 00:44+0100\n"
+"POT-Creation-Date: 2026-12-10 01:12+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: es\n"
@@ -14,73 +14,73 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: octoprint_klipper/__init__.py:395
+#: octoprint_klipper/__init__.py:394
 #: octoprint_klipper/static/js/klipper.js:1148
 msgid "Moonraker Connector"
 msgstr "Moonraker Connector"
 
-#: octoprint_klipper/__init__.py:431
+#: octoprint_klipper/__init__.py:406
 msgid "Allows to config klipper"
 msgstr "Permite configurar Klipper"
 
-#: octoprint_klipper/__init__.py:439
+#: octoprint_klipper/__init__.py:414
 msgid "Allows to list klipper files"
 msgstr "Permite listar archivos de Klipper"
 
-#: octoprint_klipper/__init__.py:447
+#: octoprint_klipper/__init__.py:422
 msgid "Allows to use klipper macros"
 msgstr "Permite usar macros de Klipper"
 
-#: octoprint_klipper/__init__.py:969
+#: octoprint_klipper/__init__.py:944
 msgid "Help for configuring OctoPrint to use Klipper"
 msgstr "Ayuda para configurar OctoPrint para usar Klipper"
 
-#: octoprint_klipper/__init__.py:1179
+#: octoprint_klipper/__init__.py:1153
 msgid "The configured serial port is not an absolute path."
 msgstr "El puerto serie configurado no es una ruta absoluta."
 
-#: octoprint_klipper/__init__.py:1200
+#: octoprint_klipper/__init__.py:1174
 msgid "Invalid error handling value."
 msgstr "Valor de gestión de errores no válido."
 
-#: octoprint_klipper/__init__.py:1212
+#: octoprint_klipper/__init__.py:1186
 msgid "The serial port must be an absolute path."
 msgstr "El puerto serie debe ser una ruta absoluta."
 
-#: octoprint_klipper/__init__.py:1228
+#: octoprint_klipper/__init__.py:1202
 msgid "The detected serial port is not available."
 msgstr "El puerto serie detectado no está disponible."
 
-#: octoprint_klipper/__init__.py:1253
+#: octoprint_klipper/__init__.py:1227
 msgid "The detected config directory is not available."
 msgstr "El directorio de configuración detectado no está disponible."
 
-#: octoprint_klipper/__init__.py:1263
+#: octoprint_klipper/__init__.py:1237
 msgid "Unknown setup wizard action."
 msgstr "Acción desconocida del asistente de configuración."
 
-#: octoprint_klipper/__init__.py:1378
+#: octoprint_klipper/__init__.py:1352
 msgid "Invalid variable name"
 msgstr "Nombre de variable no válido"
 
-#: octoprint_klipper/__init__.py:1383
+#: octoprint_klipper/__init__.py:1357
 msgid "Value must be a valid Python literal"
 msgstr "El valor debe ser un literal de Python válido"
 
-#: octoprint_klipper/__init__.py:1392
+#: octoprint_klipper/__init__.py:1366
 #: octoprint_klipper/static/js/klipper.js:537
 msgid "Printer not connected"
 msgstr "Impresora no conectada"
 
-#: octoprint_klipper/__init__.py:2612
+#: octoprint_klipper/__init__.py:2586
 msgid "Restart Klipper"
 msgstr "Reiniciar Klipper"
 
-#: octoprint_klipper/__init__.py:2619
+#: octoprint_klipper/__init__.py:2593
 msgid "You are about to restart Klipper!"
 msgstr "Está a punto de reiniciar Klipper."
 
-#: octoprint_klipper/__init__.py:2621
+#: octoprint_klipper/__init__.py:2595
 msgid "This will stop ongoing prints!"
 msgstr "Esto detendrá las impresiones en curso."
 
@@ -182,7 +182,7 @@ msgstr ""
 "Permite a las macros enviar mensajes a la consola de OctoPrint (M118 / "
 "RESPOND)."
 
-#: octoprint_klipper/modules/SetupWizard.py:178
+#: octoprint_klipper/modules/SetupWizard.py:177
 #, python-format
 msgid ""
 "The Moonraker Connector is experimental and unfinished. Version "
@@ -191,13 +191,13 @@ msgid ""
 "connector's log instead of the serial port. Expect rough edges in both "
 "plugins and report connector problems to the connector's issue tracker."
 msgstr ""
-"El conector Moonraker es experimental e inacabado. La versión %(version)s "
-"requiere OctoPrint 2.0 y sigue en desarrollo. OctoKlipper funciona con él: "
-"las respuestas de la impresora se leen del registro del conector en lugar "
-"del puerto serie. Espera asperezas en ambos plugins y comunica los "
+"El conector Moonraker es experimental e inacabado. La versión %(version)s"
+" requiere OctoPrint 2.0 y sigue en desarrollo. OctoKlipper funciona con "
+"él: las respuestas de la impresora se leen del registro del conector en "
+"lugar del puerto serie. Espera asperezas en ambos plugins y comunica los "
 "problemas del conector en el rastreador de incidencias del conector."
 
-#: octoprint_klipper/modules/SetupWizard.py:211
+#: octoprint_klipper/modules/SetupWizard.py:210
 #, python-format
 msgid ""
 "The Moonraker Connector %(version)s is installed. OctoKlipper is "
@@ -206,32 +206,16 @@ msgid ""
 "both plugins may still show rough edges."
 msgstr ""
 "El conector Moonraker %(version)s está instalado. OctoKlipper es "
-"compatible con él: las respuestas de la impresora se leen del registro del "
-"conector en lugar del puerto serie. El conector sigue en desarrollo, por lo "
-"que ambos plugins pueden mostrar aún asperezas."
+"compatible con él: las respuestas de la impresora se leen del registro "
+"del conector en lugar del puerto serie. El conector sigue en desarrollo, "
+"por lo que ambos plugins pueden mostrar aún asperezas."
 
-#: octoprint_klipper/modules/SetupWizard.py:215
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:546
+#: octoprint_klipper/modules/SetupWizard.py:214
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:534
 msgid "unknown version"
 msgstr "versión desconocida"
 
-#: octoprint_klipper/modules/SetupWizard.py:238
-#: octoprint_klipper/static/js/klipper.js:1267
-#, python-format
-msgid ""
-"OctoKlipper has not been verified with the %(connector)s connector, so "
-"printer responses may not reach it. Features that rely on console output "
-"(macro responses, probe and SAVE_CONFIG messages, PID tuning) will not "
-"work if they do not. Please report your experience over the OctoKlipper "
-"issue tracker."
-msgstr ""
-"OctoKlipper no se ha verificado con el conector %(connector)s, por lo que "
-"es posible que las respuestas de la impresora no le lleguen. En ese caso, "
-"las funciones que dependen de la salida de la consola (respuestas de "
-"macros, mensajes de sonda y SAVE_CONFIG, ajuste de PID) no funcionarán. "
-"Informa de tu experiencia en el rastreador de incidencias de OctoKlipper."
-
-#: octoprint_klipper/modules/SetupWizard.py:936
+#: octoprint_klipper/modules/SetupWizard.py:907
 #, python-format
 msgid ""
 "Klipper's host software only runs on Linux, so it cannot run on this "
@@ -243,20 +227,20 @@ msgstr ""
 "puede existir como copia del código fuente, pero OctoPrint no puede "
 "conectarse a una instancia de Klipper que se ejecute aquí."
 
-#: octoprint_klipper/modules/SetupWizard.py:940
+#: octoprint_klipper/modules/SetupWizard.py:911
 msgid "non-Linux"
 msgstr "no Linux"
 
-#: octoprint_klipper/modules/SetupWizard.py:943
+#: octoprint_klipper/modules/SetupWizard.py:914
 #, python-format
 msgid "No Klipper installation found at %(path)s."
 msgstr "No se encontró ninguna instalación de Klipper en %(path)s."
 
-#: octoprint_klipper/modules/SetupWizard.py:946
+#: octoprint_klipper/modules/SetupWizard.py:917
 msgid "The Klipper service is running."
 msgstr "El servicio de Klipper está en ejecución."
 
-#: octoprint_klipper/modules/SetupWizard.py:950
+#: octoprint_klipper/modules/SetupWizard.py:921
 msgid ""
 "Klipper is installed but its service is not running. Start it before "
 "connecting."
@@ -264,7 +248,7 @@ msgstr ""
 "Klipper está instalado, pero su servicio no está en ejecución. Inícielo "
 "antes de conectarse."
 
-#: octoprint_klipper/modules/SetupWizard.py:956
+#: octoprint_klipper/modules/SetupWizard.py:927
 msgid ""
 "The Klipper service is in a failed state. Check the Klipper log for the "
 "reason it could not start."
@@ -272,7 +256,7 @@ msgstr ""
 "El servicio de Klipper está en estado de error. Consulte el registro de "
 "Klipper para averiguar por qué no pudo iniciarse."
 
-#: octoprint_klipper/modules/SetupWizard.py:962
+#: octoprint_klipper/modules/SetupWizard.py:933
 msgid ""
 "Klipper is installed, but the state of its service could not be "
 "determined."
@@ -340,7 +324,7 @@ msgstr "Buscando actualizaciones..."
 #: octoprint_klipper/static/js/klipper.js:386
 #: octoprint_klipper/static/js/klipper.js:740
 #: octoprint_klipper/static/js/klipper.js:769
-#: octoprint_klipper/static/js/klipper.js:2114
+#: octoprint_klipper/static/js/klipper.js:2097
 msgid "Error:"
 msgstr "Error:"
 
@@ -382,7 +366,7 @@ msgid "Done!"
 msgstr "¡Hecho!"
 
 #: octoprint_klipper/static/js/klipper.js:1043
-#: octoprint_klipper/static/js/klipper.js:1331
+#: octoprint_klipper/static/js/klipper.js:1314
 msgid "No Messages"
 msgstr "No hay mensajes"
 
@@ -401,42 +385,37 @@ msgstr "Abrir los ajustes de macros"
 msgid "Open the Klipper macro settings"
 msgstr "Abrir los ajustes de macros de Klipper"
 
-#: octoprint_klipper/static/js/klipper.js:1265
-#,
-msgid "Printer responses unverified"
-msgstr "Respuestas de la impresora sin verificar"
-
-#: octoprint_klipper/static/js/klipper.js:1293
+#: octoprint_klipper/static/js/klipper.js:1276
 msgid "Install: "
 msgstr "Instalar: "
 
-#: octoprint_klipper/static/js/klipper.js:1301
+#: octoprint_klipper/static/js/klipper.js:1284
 msgid "Klipper installed successfully."
 msgstr "Klipper se instaló correctamente."
 
-#: octoprint_klipper/static/js/klipper.js:1304
+#: octoprint_klipper/static/js/klipper.js:1287
 msgid "Klipper install failed: "
 msgstr "Error al instalar Klipper: "
 
-#: octoprint_klipper/static/js/klipper.js:1322
+#: octoprint_klipper/static/js/klipper.js:1305
 #: octoprint_klipper/templates/klipper_sidebar.jinja2:59
 msgid "Go to OctoKlipper Tab"
 msgstr "Ir a la pestaña de OctoKlipper"
 
-#: octoprint_klipper/static/js/klipper.js:1372
+#: octoprint_klipper/static/js/klipper.js:1355
 msgid "Could not read klippy.log"
 msgstr "No se pudo leer klippy.log"
 
-#: octoprint_klipper/static/js/klipper.js:1449
+#: octoprint_klipper/static/js/klipper.js:1432
 msgid "Pause"
 msgstr "Pausa"
 
-#: octoprint_klipper/static/js/klipper.js:1449
+#: octoprint_klipper/static/js/klipper.js:1432
 #: octoprint_klipper/templates/klipper_leveling_dialog.jinja2:35
 msgid "Start"
 msgstr "Iniciar"
 
-#: octoprint_klipper/static/js/klipper.js:1624
+#: octoprint_klipper/static/js/klipper.js:1607
 #, python-format
 msgid ""
 "showing %(displayed)d lines (%(filtered)d of %(total)d total lines "
@@ -445,61 +424,61 @@ msgstr ""
 "mostrando %(displayed)d líneas (%(filtered)d de %(total)d líneas totales "
 "filtradas)"
 
-#: octoprint_klipper/static/js/klipper.js:1630
+#: octoprint_klipper/static/js/klipper.js:1613
 #, python-format
 msgid "showing %(displayed)d lines"
 msgstr "mostrando %(displayed)d líneas"
 
-#: octoprint_klipper/static/js/klipper.js:1727
+#: octoprint_klipper/static/js/klipper.js:1710
 msgid "Settings reset"
 msgstr "Ajustes restablecidos"
 
-#: octoprint_klipper/static/js/klipper.js:1728
+#: octoprint_klipper/static/js/klipper.js:1711
 msgid "All OctoKlipper settings have been reset to their defaults."
 msgstr ""
 "Todos los ajustes de OctoKlipper se han restablecido a sus valores "
 "predeterminados."
 
-#: octoprint_klipper/static/js/klipper.js:1732
+#: octoprint_klipper/static/js/klipper.js:1715
 msgid "Reset failed"
 msgstr "Error al restablecer"
 
-#: octoprint_klipper/static/js/klipper.js:1771
+#: octoprint_klipper/static/js/klipper.js:1754
 msgid "Restarted Klipper"
 msgstr "Klipper reiniciado"
 
-#: octoprint_klipper/static/js/klipper.js:1774
-#: octoprint_klipper/static/js/klipper.js:1779
+#: octoprint_klipper/static/js/klipper.js:1757
+#: octoprint_klipper/static/js/klipper.js:1762
 msgid "Restarting Klipper failed"
 msgstr "No se pudo reiniciar Klipper"
 
-#: octoprint_klipper/static/js/klipper.js:1793
-#: octoprint_klipper/static/js/klipper.js:2057
+#: octoprint_klipper/static/js/klipper.js:1776
+#: octoprint_klipper/static/js/klipper.js:2040
 msgid "All ongoing Prints will be stopped!"
 msgstr "Se detendrán todas las impresiones en curso."
 
-#: octoprint_klipper/static/js/klipper.js:1795
+#: octoprint_klipper/static/js/klipper.js:1778
 msgid "Command to be used: "
 msgstr "Comando que se usará: "
 
-#: octoprint_klipper/static/js/klipper.js:1800
+#: octoprint_klipper/static/js/klipper.js:1783
 msgid "Restart Klipper?"
 msgstr "¿Reiniciar Klipper?"
 
-#: octoprint_klipper/static/js/klipper.js:1802
+#: octoprint_klipper/static/js/klipper.js:1785
 #: octoprint_klipper/templates/klipper_tab_main.jinja2:123
 msgid "Restart"
 msgstr "Reiniciar"
 
-#: octoprint_klipper/static/js/klipper.js:1802
+#: octoprint_klipper/static/js/klipper.js:1785
 msgid "Restart and don't ask this again."
 msgstr "Reiniciar y no volver a preguntar."
 
-#: octoprint_klipper/static/js/klipper.js:1835
+#: octoprint_klipper/static/js/klipper.js:1818
 msgid "Unsecured connection"
 msgstr "Conexión no segura"
 
-#: octoprint_klipper/static/js/klipper.js:1838
+#: octoprint_klipper/static/js/klipper.js:1821
 msgid ""
 "Your connection to OctoPrint is not encrypted (no HTTPS) and not "
 "localhost. The sudo password would be transmitted in plain text."
@@ -507,15 +486,15 @@ msgstr ""
 "Su conexión a OctoPrint no está cifrada (sin HTTPS) y no es localhost. La"
 " contraseña de sudo se transmitiría en texto plano."
 
-#: octoprint_klipper/static/js/klipper.js:1842
+#: octoprint_klipper/static/js/klipper.js:1825
 msgid "Send password anyway"
 msgstr "Enviar la contraseña de todos modos"
 
-#: octoprint_klipper/static/js/klipper.js:1863
+#: octoprint_klipper/static/js/klipper.js:1846
 msgid "Can't install while printing"
 msgstr "No se puede instalar durante la impresión"
 
-#: octoprint_klipper/static/js/klipper.js:1864
+#: octoprint_klipper/static/js/klipper.js:1847
 msgid ""
 "A print job is currently in progress. Installing will be prevented until "
 "it is done."
@@ -523,26 +502,26 @@ msgstr ""
 "Hay un trabajo de impresión en curso. Se impedirá la instalación hasta "
 "que termine."
 
-#: octoprint_klipper/static/js/klipper.js:1872
+#: octoprint_klipper/static/js/klipper.js:1855
 #: octoprint_klipper/templates/klipper_settings_dialog.jinja2:853
 msgid "Install Klipper"
 msgstr "Instalar Klipper"
 
-#: octoprint_klipper/static/js/klipper.js:1898
+#: octoprint_klipper/static/js/klipper.js:1881
 msgid "Installing Klipper..."
 msgstr "Instalando Klipper..."
 
-#: octoprint_klipper/static/js/klipper.js:1899
+#: octoprint_klipper/static/js/klipper.js:1882
 msgid "Now installing Klipper, please wait. This can take several minutes."
 msgstr ""
 "Instalando Klipper ahora, espere por favor. Esto puede tardar varios "
 "minutos."
 
-#: octoprint_klipper/static/js/klipper.js:1933
+#: octoprint_klipper/static/js/klipper.js:1916
 msgid "Can't update while printing"
 msgstr "No se puede actualizar durante la impresión"
 
-#: octoprint_klipper/static/js/klipper.js:1934
+#: octoprint_klipper/static/js/klipper.js:1917
 msgid ""
 "A print job is currently in progress. Updating will be prevented until it"
 " is done."
@@ -550,11 +529,11 @@ msgstr ""
 "Hay un trabajo de impresión en curso. Se impedirá la actualización hasta "
 "que termine."
 
-#: octoprint_klipper/static/js/klipper.js:1943
+#: octoprint_klipper/static/js/klipper.js:1926
 msgid "Can't update while throttled"
 msgstr "No se puede actualizar con el sistema limitado"
 
-#: octoprint_klipper/static/js/klipper.js:1944
+#: octoprint_klipper/static/js/klipper.js:1927
 msgid ""
 "Your system is currently throttled. OctoPrint refuses to run updates "
 "while in this state due to possible stability issues."
@@ -563,32 +542,32 @@ msgstr ""
 "actualizaciones en este estado debido a posibles problemas de "
 "estabilidad."
 
-#: octoprint_klipper/static/js/klipper.js:1992
+#: octoprint_klipper/static/js/klipper.js:1975
 msgid "Updating..."
 msgstr "Actualizando..."
 
-#: octoprint_klipper/static/js/klipper.js:1993
+#: octoprint_klipper/static/js/klipper.js:1976
 msgid "Now updating, please wait."
 msgstr "Actualizando ahora, espere por favor."
 
-#: octoprint_klipper/static/js/klipper.js:2022
+#: octoprint_klipper/static/js/klipper.js:2005
 #: octoprint_klipper/templates/klipper_settings_dialog.jinja2:15
 msgid "Klipper Update"
 msgstr "Actualización de Klipper"
 
-#: octoprint_klipper/static/js/klipper.js:2025
+#: octoprint_klipper/static/js/klipper.js:2008
 msgid "You have uncommitted changes."
 msgstr "Tiene cambios sin confirmar."
 
-#: octoprint_klipper/static/js/klipper.js:2026
+#: octoprint_klipper/static/js/klipper.js:2009
 msgid "Would you like to stash them and update?"
 msgstr "¿Desea guardarlos temporalmente y actualizar?"
 
-#: octoprint_klipper/static/js/klipper.js:2028
+#: octoprint_klipper/static/js/klipper.js:2011
 msgid "Stash and Update"
 msgstr "Guardar y actualizar"
 
-#: octoprint_klipper/static/js/klipper.js:2028
+#: octoprint_klipper/static/js/klipper.js:2011
 #: octoprint_klipper/templates/dialogs/configs.jinja2:18
 #: octoprint_klipper/templates/dialogs/configs.jinja2:43
 #: octoprint_klipper/templates/dialogs/configs.jinja2:81
@@ -600,20 +579,20 @@ msgstr "Guardar y actualizar"
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: octoprint_klipper/static/js/klipper.js:2060
+#: octoprint_klipper/static/js/klipper.js:2043
 msgid "Update Klipper?"
 msgstr "¿Actualizar Klipper?"
 
-#: octoprint_klipper/static/js/klipper.js:2062
+#: octoprint_klipper/static/js/klipper.js:2045
 msgid "Update"
 msgstr "Actualizar"
 
-#: octoprint_klipper/static/js/klipper.js:2104
+#: octoprint_klipper/static/js/klipper.js:2087
 msgid "Copied"
 msgstr "Copiado"
 
-#: octoprint_klipper/static/js/klipper.js:2110
-#: octoprint_klipper/static/js/klipper.js:2118
+#: octoprint_klipper/static/js/klipper.js:2093
+#: octoprint_klipper/static/js/klipper.js:2101
 #: octoprint_klipper/templates/klipper_settings_dialog.jinja2:510
 msgid "Copy to Clipboard"
 msgstr "Copiar al portapapeles"
@@ -1350,21 +1329,11 @@ msgstr ""
 "Cambia una configuración global de OctoPrint que también afecta a "
 "instalaciones que no usan Klipper."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:506
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:516
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:505
 msgid "Connect & verify"
 msgstr "Conectar y verificar"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:507
-msgid ""
-"Printer responses are not available over this connector, so OctoKlipper "
-"cannot verify the connection or parse console output."
-msgstr ""
-"Las respuestas de la impresora no están disponibles a través de este "
-"conector, por lo que OctoKlipper no puede verificar la conexión ni "
-"analizar la salida de la consola."
-
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:517
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:506
 msgid ""
 "Click \"Connect & send status\" to connect (if needed) and send "
 "\"status\" automatically. An error about the config file is the expected "
@@ -1374,11 +1343,11 @@ msgstr ""
 " y enviar \"status\" automáticamente. Un error sobre el archivo de "
 "configuración es el resultado esperado."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:530
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:518
 msgid "Slicer"
 msgstr "Laminador"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:531
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:519
 msgid ""
 "Set your slicer's g-code flavor to Marlin, do not enable \"coasting\", "
 "and prefer START_PRINT/END_PRINT macros."
@@ -1386,51 +1355,51 @@ msgstr ""
 "Configure el sabor de g-code de su laminador en Marlin, no active "
 "\\\"coasting\\\" y prefiera las macros START_PRINT/END_PRINT."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:543
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:531
 msgid "Optional: Moonraker (experimental)"
 msgstr "Opcional: Moonraker (experimental)"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:545
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:533
 #, python-format
 msgid "Moonraker Connector %(version)s is installed."
 msgstr "Moonraker Connector %(version)s está instalado."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:548
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:536
 msgid "The Moonraker Connector is not installed."
 msgstr "El Moonraker Connector no está instalado."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:570
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:558
 msgid "Failed to load the setup wizard state."
 msgstr "No se pudo cargar el estado del asistente de configuración."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:587
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:593
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:602
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:575
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:581
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:590
 #: octoprint_klipper/templates/klipper_settings_dialog.jinja2:33
 #: octoprint_klipper/templates/klipper_setup_wizard_dialog.jinja2:5
 msgid "Setup Wizard"
 msgstr "Asistente de configuración"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:588
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:603
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:576
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:591
 msgid "Could not apply the fix."
 msgstr "No se pudo aplicar la corrección."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:594
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:582
 msgid "Fix applied."
 msgstr "Corrección aplicada."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:617
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:605
 #, python-format
 msgid "%(count)s problem(s) need attention."
 msgstr "%(count)s problema(s) requieren atención."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:620
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:608
 #, python-format
 msgid "%(count)s warning(s)."
 msgstr "%(count)s advertencia(s)."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:622
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:610
 msgid "Everything looks good."
 msgstr "Todo parece correcto."
 
@@ -2992,4 +2961,42 @@ msgstr "No se pudo extraer la versión del archivo: "
 #~ "de funcionalidades posterior. Por ahora, "
 #~ "use OctoKlipper o el Moonraker "
 #~ "Connector."
+
+#~ msgid ""
+#~ "OctoKlipper has not been verified with"
+#~ " the %(connector)s connector, so printer"
+#~ " responses may not reach it. Features"
+#~ " that rely on console output (macro"
+#~ " responses, probe and SAVE_CONFIG messages,"
+#~ " PID tuning) will not work if "
+#~ "they do not. Please report your "
+#~ "experience over the OctoKlipper issue "
+#~ "tracker."
+#~ msgstr ""
+#~ "OctoKlipper no se ha verificado con "
+#~ "el conector %(connector)s, por lo que"
+#~ " es posible que las respuestas de "
+#~ "la impresora no le lleguen. En ese"
+#~ " caso, las funciones que dependen de"
+#~ " la salida de la consola (respuestas"
+#~ " de macros, mensajes de sonda y "
+#~ "SAVE_CONFIG, ajuste de PID) no "
+#~ "funcionarán. Informa de tu experiencia "
+#~ "en el rastreador de incidencias de "
+#~ "OctoKlipper."
+
+#~ msgid "Printer responses unverified"
+#~ msgstr "Respuestas de la impresora sin verificar"
+
+#~ msgid ""
+#~ "Printer responses are not available over"
+#~ " this connector, so OctoKlipper cannot "
+#~ "verify the connection or parse console"
+#~ " output."
+#~ msgstr ""
+#~ "Las respuestas de la impresora no "
+#~ "están disponibles a través de este "
+#~ "conector, por lo que OctoKlipper no "
+#~ "puede verificar la conexión ni analizar"
+#~ " la salida de la consola."
 
