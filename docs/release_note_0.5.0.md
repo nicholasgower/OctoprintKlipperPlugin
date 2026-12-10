@@ -63,6 +63,7 @@ over Moonraker.
 
 - Install the connector (`pip install OctoPrint-MoonrakerConnector`) and pick **Moonraker** as the connection type — OctoKlipper's connection panel shows its host, port and API key fields.
 - The Setup Wizard shows which Moonraker OctoKlipper talks to (host:port, live while connected) and whether an API key is set — the key itself never leaves the server.
+- `SAVE_CONFIG` is still noticed over Moonraker (OctoPrint only runs its gcode-sent hook on the serial connection, so the command is read from the connector's log), and the editor offers to reload the config as before.
 - The Setup Wizard's Moonraker step and a startup notice in the web UI (shown on every page load, on any page) name the installed version and link to the connector's documentation.
 - The connector is still experimental and requires OctoPrint 2.0: the notice says so, and connector problems belong in the [connector's issue tracker](https://github.com/OctoPrint/OctoPrint-MoonrakerConnector/issues).
 - If you connect through any connector, OctoKlipper reads the printer's answers, so **Connect & verify** works there too; the old "responses unavailable over this connector" warning is gone.

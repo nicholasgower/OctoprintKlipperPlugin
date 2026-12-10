@@ -1,4 +1,5 @@
 v0.5.0
+2026-12-10: the "reload config after SAVE_CONFIG" prompt also appears over the Moonraker Connector now (the sent command is read from the connector's log, because OctoPrint only runs its gcode-sent hook on the serial connection)
 2026-12-10: the Setup Wizard's Moonraker step shows which Moonraker OctoKlipper talks to (host:port, live while connected, plus whether an API key is set)
 2026-12-10: OctoKlipper now works with the OctoPrint Moonraker Connector: printer responses are read from the connector's log, so macro responses, probe and SAVE_CONFIG messages, PID tuning and log analysis keep working over Moonraker
 2026-12-10: the Moonraker Connector note states that OctoKlipper is supported with it (instead of "cannot be used together") and that the connector is still under development; connector problems belong in the connector's issue tracker
