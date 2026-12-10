@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OctoKlipper 0.3.8.4\n"
 "Report-Msgid-Bugs-To: i18n@octoprint.org\n"
-"POT-Creation-Date: 2026-12-10 01:12+0100\n"
+"POT-Creation-Date: 2026-12-10 01:32+0100\n"
 "PO-Revision-Date: 2021-05-13 17:32+0200\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: de\n"
@@ -40,52 +40,52 @@ msgstr "Erlaubt Makros zu benutzen"
 msgid "Help for configuring OctoPrint to use Klipper"
 msgstr "Hilfe beim Konfigurieren von OctoPrint für die Verwendung von Klipper"
 
-#: octoprint_klipper/__init__.py:1153
+#: octoprint_klipper/__init__.py:1158
 msgid "The configured serial port is not an absolute path."
 msgstr "Der konfigurierte serielle Port ist kein absoluter Pfad."
 
-#: octoprint_klipper/__init__.py:1174
+#: octoprint_klipper/__init__.py:1179
 msgid "Invalid error handling value."
 msgstr "Ungültiger Wert für die Fehlerbehandlung."
 
-#: octoprint_klipper/__init__.py:1186
+#: octoprint_klipper/__init__.py:1191
 msgid "The serial port must be an absolute path."
 msgstr "Der serielle Port muss ein absoluter Pfad sein."
 
-#: octoprint_klipper/__init__.py:1202
+#: octoprint_klipper/__init__.py:1207
 msgid "The detected serial port is not available."
 msgstr "Der erkannte serielle Port ist nicht verfügbar."
 
-#: octoprint_klipper/__init__.py:1227
+#: octoprint_klipper/__init__.py:1232
 msgid "The detected config directory is not available."
 msgstr "Das erkannte Konfigurationsverzeichnis ist nicht verfügbar."
 
-#: octoprint_klipper/__init__.py:1237
+#: octoprint_klipper/__init__.py:1242
 msgid "Unknown setup wizard action."
 msgstr "Unbekannte Aktion des Einrichtungsassistenten."
 
-#: octoprint_klipper/__init__.py:1352
+#: octoprint_klipper/__init__.py:1357
 msgid "Invalid variable name"
 msgstr "Ungültiger Variablenname"
 
-#: octoprint_klipper/__init__.py:1357
+#: octoprint_klipper/__init__.py:1362
 msgid "Value must be a valid Python literal"
 msgstr "Der Wert muss ein gültiges Python-Literal sein"
 
-#: octoprint_klipper/__init__.py:1366
+#: octoprint_klipper/__init__.py:1371
 #: octoprint_klipper/static/js/klipper.js:537
 msgid "Printer not connected"
 msgstr "Drucker nicht verbunden"
 
-#: octoprint_klipper/__init__.py:2586
+#: octoprint_klipper/__init__.py:2591
 msgid "Restart Klipper"
 msgstr "Klipper Neustart"
 
-#: octoprint_klipper/__init__.py:2593
+#: octoprint_klipper/__init__.py:2598
 msgid "You are about to restart Klipper!"
 msgstr "Sie sind dabei Klipper neu zu starten!"
 
-#: octoprint_klipper/__init__.py:2595
+#: octoprint_klipper/__init__.py:2600
 msgid "This will stop ongoing prints!"
 msgstr "Dies wird laufende Aufträge abbrechen!"
 
@@ -187,7 +187,7 @@ msgstr ""
 "Ermöglicht Makros, Nachrichten an die OctoPrint-Konsole zu senden (M118 /"
 " RESPOND)."
 
-#: octoprint_klipper/modules/SetupWizard.py:177
+#: octoprint_klipper/modules/SetupWizard.py:229
 #, python-format
 msgid ""
 "The Moonraker Connector is experimental and unfinished. Version "
@@ -203,7 +203,7 @@ msgstr ""
 "Schnittstelle. Rechne bei beiden Plugins mit Ecken und Kanten und melde "
 "Probleme des Connectors im Issue-Tracker des Connectors."
 
-#: octoprint_klipper/modules/SetupWizard.py:210
+#: octoprint_klipper/modules/SetupWizard.py:262
 #, python-format
 msgid ""
 "The Moonraker Connector %(version)s is installed. OctoKlipper is "
@@ -217,12 +217,12 @@ msgstr ""
 "befindet sich noch in Entwicklung, daher können beide Plugins noch Ecken "
 "und Kanten zeigen."
 
-#: octoprint_klipper/modules/SetupWizard.py:214
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:534
+#: octoprint_klipper/modules/SetupWizard.py:266
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:219
 msgid "unknown version"
 msgstr "unbekannte Version"
 
-#: octoprint_klipper/modules/SetupWizard.py:907
+#: octoprint_klipper/modules/SetupWizard.py:959
 #, python-format
 msgid ""
 "Klipper's host software only runs on Linux, so it cannot run on this "
@@ -234,20 +234,20 @@ msgstr ""
 "Klipper-Pfad kann als Quellcode-Kopie existieren, aber OctoPrint kann "
 "keine Verbindung zu einer hier laufenden Klipper-Instanz herstellen."
 
-#: octoprint_klipper/modules/SetupWizard.py:911
+#: octoprint_klipper/modules/SetupWizard.py:963
 msgid "non-Linux"
 msgstr "Nicht-Linux"
 
-#: octoprint_klipper/modules/SetupWizard.py:914
+#: octoprint_klipper/modules/SetupWizard.py:966
 #, python-format
 msgid "No Klipper installation found at %(path)s."
 msgstr "Keine Klipper-Installation unter %(path)s gefunden."
 
-#: octoprint_klipper/modules/SetupWizard.py:917
+#: octoprint_klipper/modules/SetupWizard.py:969
 msgid "The Klipper service is running."
 msgstr "Der Klipper-Dienst läuft."
 
-#: octoprint_klipper/modules/SetupWizard.py:921
+#: octoprint_klipper/modules/SetupWizard.py:973
 msgid ""
 "Klipper is installed but its service is not running. Start it before "
 "connecting."
@@ -255,7 +255,7 @@ msgstr ""
 "Klipper ist installiert, aber der zugehörige Dienst läuft nicht. Starten "
 "Sie ihn vor dem Verbinden."
 
-#: octoprint_klipper/modules/SetupWizard.py:927
+#: octoprint_klipper/modules/SetupWizard.py:979
 msgid ""
 "The Klipper service is in a failed state. Check the Klipper log for the "
 "reason it could not start."
@@ -263,7 +263,7 @@ msgstr ""
 "Der Klipper-Dienst befindet sich in einem Fehlerzustand. Prüfen Sie das "
 "Klipper-Log, um den Grund für den fehlgeschlagenen Start zu ermitteln."
 
-#: octoprint_klipper/modules/SetupWizard.py:933
+#: octoprint_klipper/modules/SetupWizard.py:985
 msgid ""
 "Klipper is installed, but the state of its service could not be "
 "determined."
@@ -1090,80 +1090,121 @@ msgstr "Info"
 msgid "Skipped"
 msgstr "Übersprungen"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:222
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:218
+#, python-format
+msgid "Moonraker Connector %(version)s is installed."
+msgstr "Moonraker Connector %(version)s ist installiert."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:221
+msgid "The Moonraker Connector is not installed."
+msgstr "Der Moonraker Connector ist nicht installiert."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:228
+#, python-format
+msgid "%(host)s:%(port)s"
+msgstr "%(host)s:%(port)s"
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:230
+#
+msgid "no port"
+msgstr "kein Port"
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:235
+#, python-format
+msgid "Connected to %(target)s."
+msgstr "Verbunden mit %(target)s."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:236
+#, python-format
+msgid "Configured for %(target)s."
+msgstr "Konfiguriert für %(target)s."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:238
+msgid "No Moonraker host is configured yet."
+msgstr "Es ist noch kein Moonraker-Host konfiguriert."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:244
+msgid "An API key is set."
+msgstr "Ein API-Key ist gesetzt."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:245
+msgid "No API key is set."
+msgstr "Es ist kein API-Key gesetzt."
+
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:262
 msgid "Environment"
 msgstr "Umgebung"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:223
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:263
 #, python-format
 msgid "OctoPrint %(version)s on %(platform)s."
 msgstr "OctoPrint %(version)s auf %(platform)s."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:225
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:265
 msgid "an unknown platform"
 msgstr "eine unbekannte Plattform"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:238
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:278
 msgid "Klipper host"
 msgstr "Klipper-Host"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:245
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:275
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:285
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:315
 msgid "directory exists"
 msgstr "Verzeichnis vorhanden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:246
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:276
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:286
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:316
 msgid "directory missing"
 msgstr "Verzeichnis fehlt"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:255
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:295
 msgid "Klipper service"
 msgstr "Klipper-Dienst"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:257
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:297
 #, python-format
 msgid "service state: %(state)s"
 msgstr "Dienststatus: %(state)s"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:260
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:300
 msgid "not applicable on this platform"
 msgstr "auf dieser Plattform nicht zutreffend"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:281
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:321
 msgid "file exists"
 msgstr "Datei vorhanden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:281
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:321
 msgid "file missing"
 msgstr "Datei fehlt"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:288
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:328
 msgid "a Klipper config directory was found — Klipper reads printer.cfg from here"
 msgstr ""
 "ein Klipper-Konfigurationsverzeichnis wurde gefunden – Klipper liest "
 "printer.cfg von hier"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:294
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:334
 msgid "Config directory"
 msgstr "Konfigurationsverzeichnis"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:296
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:336
 #, python-format
 msgid "Base config found at %(path)s."
 msgstr "Basiskonfiguration unter %(path)s gefunden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:299
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:339
 msgid "The Klipper config directory or base config could not be found."
 msgstr ""
 "Das Klipper-Konfigurationsverzeichnis oder die Basiskonfiguration wurde "
 "nicht gefunden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:303
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:343
 msgid "Use detected config directory"
 msgstr "Erkanntes Konfigurationsverzeichnis verwenden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:305
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:345
 #, python-format
 msgid ""
 "Uses %(path)s as the config directory and its printer.cfg as the base "
@@ -1172,42 +1213,42 @@ msgstr ""
 "Verwendet %(path)s als Konfigurationsverzeichnis und dessen printer.cfg "
 "als Basiskonfiguration."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:324
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:364
 #, python-format
 msgid "missing (line %(line)s)"
 msgstr "fehlt (Zeile %(line)s)"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:330
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:370
 msgid "Config tree"
 msgstr "Konfigurationsbaum"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:332
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:372
 #, python-format
 msgid "printer.cfg and its [include]d files: %(count)s file(s)."
 msgstr "printer.cfg und ihre [include]-Dateien: %(count)s Datei(en)."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:351
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:391
 msgid "Required sections"
 msgstr "Erforderliche Abschnitte"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:353
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:393
 #, python-format
 msgid "%(count)s section(s) not found in the config tree."
 msgstr "%(count)s Abschnitt(e) im Konfigurationsbaum nicht gefunden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:356
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:396
 msgid "All recommended sections are present."
 msgstr "Alle empfohlenen Abschnitte sind vorhanden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:378
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:418
 msgid "registered as an additional serial port"
 msgstr "als zusätzlicher serieller Port registriert"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:379
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:419
 msgid "NOT registered as an additional serial port"
 msgstr "NICHT als zusätzlicher serieller Port registriert"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:389
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:429
 msgid ""
 "OctoPrint does not expand ~ or environment variables in the serial port, "
 "so this path cannot be used"
@@ -1215,16 +1256,16 @@ msgstr ""
 "OctoPrint löst „~“ und Umgebungsvariablen im seriellen Port nicht auf, "
 "daher kann dieser Pfad nicht verwendet werden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:395
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:435
 #, python-format
 msgid "the port file exists (symlink to %(target)s)"
 msgstr "die Portdatei ist vorhanden (Symlink auf %(target)s)"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:398
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:438
 msgid "the port file exists"
 msgstr "die Portdatei ist vorhanden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:401
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:441
 #, python-format
 msgid ""
 "the port is a symlink to %(target)s, which only exists while Klipper is "
@@ -1233,25 +1274,25 @@ msgstr ""
 "der Port ist ein Symlink auf %(target)s, der nur existiert, solange "
 "Klipper läuft"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:404
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:444
 msgid "an unknown target"
 msgstr "ein unbekanntes Ziel"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:406
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:446
 msgid "the port file does not exist yet (Klipper may not be running)"
 msgstr "die Portdatei existiert noch nicht (Klipper läuft möglicherweise nicht)"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:415
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:455
 msgid "a modern Klipper serial port was found — consider using it"
 msgstr ""
 "ein moderner Klipper-Seriellport wurde gefunden — erwägen Sie dessen "
 "Verwendung"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:428
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:468
 msgid "Use absolute path"
 msgstr "Absoluten Pfad verwenden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:429
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:469
 msgid ""
 "Stores the expanded absolute path, because OctoPrint does not expand ~ or"
 " environment variables in the serial port."
@@ -1259,33 +1300,33 @@ msgstr ""
 "Speichert den expandierten absoluten Pfad, da OctoPrint „~“ und "
 "Umgebungsvariablen im seriellen Port nicht auflöst."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:436
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:476
 msgid "Use detected port"
 msgstr "Erkannten Port verwenden"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:438
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:478
 #, python-format
 msgid "Uses %(port)s and registers it as an additional serial port."
 msgstr "Verwendet %(port)s und registriert ihn als zusätzlichen seriellen Port."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:446
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:486
 msgid "Add port"
 msgstr "Port hinzufügen"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:448
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:488
 #, python-format
 msgid "Adds %(port)s to OctoPrint's additional serial ports."
 msgstr "Fügt %(port)s zu den zusätzlichen seriellen Ports von OctoPrint hinzu."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:458
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:498
 msgid "Serial port"
 msgstr "Serieller Port"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:460
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:500
 msgid "The Klipper virtual serial port is registered and available."
 msgstr "Der virtuelle serielle Port von Klipper ist registriert und verfügbar."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:462
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:502
 msgid ""
 "The Klipper serial port is not an absolute path. OctoPrint does not "
 "expand ~ or environment variables, so it cannot be used."
@@ -1293,21 +1334,21 @@ msgstr ""
 "Der Klipper-Port ist kein absoluter Pfad. OctoPrint löst „~“ und "
 "Umgebungsvariablen nicht auf, daher kann er nicht verwendet werden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:465
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:505
 msgid "OctoPrint cannot use the Klipper virtual serial port yet."
 msgstr ""
 "OctoPrint kann den virtuellen seriellen Port von Klipper noch nicht "
 "verwenden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:476
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:516
 msgid "Error handling"
 msgstr "Fehlerbehandlung"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:478
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:518
 msgid "OctoPrint is set to \"cancel\" — correct for Klipper."
 msgstr "OctoPrint ist auf \\\"cancel\\\" eingestellt — korrekt für Klipper."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:480
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:520
 #, python-format
 msgid ""
 "OctoPrint is set to \"%(current)s\". Klipper expects \"cancel\" so the "
@@ -1317,25 +1358,25 @@ msgstr ""
 "\\\"cancel\\\", damit die Verbindung bestehen bleibt, wenn ein Druck "
 "abgebrochen wird."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:483
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:523
 msgid "unset"
 msgstr "nicht gesetzt"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:486
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:526
 msgid "Set to cancel"
 msgstr "Auf cancel setzen"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:489
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:529
 msgid "Changes a global OctoPrint setting that also affects non-Klipper setups."
 msgstr ""
 "Ändert eine globale OctoPrint-Einstellung, die auch Nicht-Klipper-Setups "
 "betrifft."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:505
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:545
 msgid "Connect & verify"
 msgstr "Verbinden und prüfen"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:506
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:546
 msgid ""
 "Click \"Connect & send status\" to connect (if needed) and send "
 "\"status\" automatically. An error about the config file is the expected "
@@ -1345,11 +1386,11 @@ msgstr ""
 "nötig) und automatisch \"status\" zu senden. Ein Fehler bezüglich der "
 "Konfigurationsdatei ist das erwartete Ergebnis."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:518
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:558
 msgid "Slicer"
 msgstr "Slicer"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:519
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:559
 msgid ""
 "Set your slicer's g-code flavor to Marlin, do not enable \"coasting\", "
 "and prefer START_PRINT/END_PRINT macros."
@@ -1357,51 +1398,42 @@ msgstr ""
 "Stellen Sie den G-Code-Dialekt Ihres Slicers auf Marlin, aktivieren Sie "
 "\\\"coasting\\\" nicht und bevorzugen Sie START_PRINT/END_PRINT-Makros."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:531
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:571
 msgid "Optional: Moonraker (experimental)"
 msgstr "Optional: Moonraker (experimentell)"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:533
-#, python-format
-msgid "Moonraker Connector %(version)s is installed."
-msgstr "Moonraker Connector %(version)s ist installiert."
-
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:536
-msgid "The Moonraker Connector is not installed."
-msgstr "Der Moonraker Connector ist nicht installiert."
-
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:558
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:594
 msgid "Failed to load the setup wizard state."
 msgstr "Der Status des Einrichtungsassistenten konnte nicht geladen werden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:575
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:581
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:590
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:611
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:617
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:626
 #: octoprint_klipper/templates/klipper_settings_dialog.jinja2:33
 #: octoprint_klipper/templates/klipper_setup_wizard_dialog.jinja2:5
 msgid "Setup Wizard"
 msgstr "Einrichtungsassistent"
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:576
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:591
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:612
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:627
 msgid "Could not apply the fix."
 msgstr "Die Korrektur konnte nicht angewendet werden."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:582
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:618
 msgid "Fix applied."
 msgstr "Korrektur angewendet."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:605
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:641
 #, python-format
 msgid "%(count)s problem(s) need attention."
 msgstr "%(count)s Problem(e) erfordern Aufmerksamkeit."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:608
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:644
 #, python-format
 msgid "%(count)s warning(s)."
 msgstr "%(count)s Warnung(en)."
 
-#: octoprint_klipper/static/js/klipper_setup_wizard.js:610
+#: octoprint_klipper/static/js/klipper_setup_wizard.js:646
 msgid "Everything looks good."
 msgstr "Alles sieht gut aus."
 
